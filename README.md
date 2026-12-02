@@ -24,7 +24,7 @@ The package also includes a custom S3 class, `eco_trend`, with a dedicated print
 
 ## Installation
 
-EcoTrendR can be installed directly from GitHub using the `remotes` package.
+EcoTrendR can be installed directly from GitHub using the `remotes` package. It includes a functional NOAA dataset featuring location, maximum temperature, minimum temperature, wind speed, and precipitation.
 
 ```r
 install.packages("remotes")
