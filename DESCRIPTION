@@ -6,7 +6,7 @@ Authors@R:
 Description: This package is designed to be used with standardized data to provide tools for climate analysis. Includes functions for analyzing temperature trends and seasonal variation.
 Imports: ggplot2, stats
 Depends:
-    R (>= 3.1.2)
+    R (>= 3.5)
 License: CC0
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
