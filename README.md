@@ -219,4 +219,4 @@ GitHub: [JPom095](https://github.com/JPom095)
 
 ## AI Use Statement
 
-ChatGPT was used as an AI assistance tool during the development of EcoTrendR. It assisted with brainstorming package functionality, suggesting R code implementations, troubleshooting errors, and drafting documentation. The author reviewed, modified, implemented, and tested the package code, conducted the environmental data analysis, and made the final decisions regarding package functionality and design.
+AI use was a stepping stone used for perfect recall and syntax correction/troubleshooting. It aided in brainstorming and crrecting many user errors. CHATGPT was the tool used for these steps.
